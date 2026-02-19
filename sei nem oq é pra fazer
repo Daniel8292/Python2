@@ -1,0 +1,9 @@
+  
+faturamento = 1000
+custo = 700
+lucro = faturamento - custo
+print("o faturamento foi de", 1000)
+print("o custo foi de", 700)
+print("0 lucro foi de", 1000 - 700)
+print("a margem de lucro foi",margem_lucro)
+#porcetagem 10% no python é 0.1
